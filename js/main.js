@@ -48,6 +48,9 @@
     const range = n >= 7 ? 'high' : n >= 4 ? 'mid' : 'low';
     titles.forEach(t => { const on = t.dataset.range === range; t.classList.toggle('is-on', on); t.setAttribute('aria-hidden', !on); });
     pain.setAttribute('aria-valuetext', `${n} de 10, ${painWord(n)}`);
+    hero.dataset.range = range;
+    $('.hv-num').textContent = n;
+    $('.hv-word').textContent = n === 0 ? 'sem dor' : 'dor ' + painWord(n);
   }
   pain.addEventListener('input', () => { userTouched = true; setPain(+pain.value); });
   setPain(8);

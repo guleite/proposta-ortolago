@@ -46,19 +46,13 @@
 <main id="conteudo">
 
 <!-- HERO · Escala da dor -->
-<section class="hero" data-level="8" aria-labelledby="hero-title">
-  <div class="hero-media" aria-hidden="true">
-    <img class="hero-img hero-img--dor" src="assets/img/dor.jpg" alt="">
-    <img class="hero-img hero-img--livre" src="assets/img/livre.jpg" alt="">
-    <div class="hero-veil"></div>
-  </div>
-
+<section class="hero" aria-labelledby="hero-title">
   <div class="hero-copy">
     <p class="hero-kicker">Centro de controle da dor · Brasília</p>
     <h1 id="hero-title" class="hero-title">
       <span class="ht" data-range="high">Acordar travado todos os dias não é normal.</span>
       <span class="ht" data-range="mid">Dor não é diagnóstico. É o começo de uma investigação.</span>
-      <span class="ht" data-range="low">Viver sem dor é possível.</span>
+      <span class="ht" data-range="low">Viver sem dor é possível. E começa por uma boa conversa.</span>
     </h1>
     <p class="hero-sub">Ortopedia, fisioterapia, RPG, osteopatia, nutrição e psicologia trabalhando no mesmo plano — o seu. Arraste a escala e conte pra gente onde você está hoje.</p>
     <div class="hero-actions">
@@ -79,6 +73,27 @@
         <li>0</li><li>1</li><li>2</li><li>3</li><li>4</li><li>5</li><li>6</li><li>7</li><li>8</li><li>9</li><li>10</li>
       </ol>
     </div>
+  </div>
+
+  <div class="hero-visual" aria-hidden="true">
+    <svg class="hv-orbit" viewBox="0 0 600 600">
+      <ellipse cx="300" cy="300" rx="286" ry="286" />
+      <ellipse cx="300" cy="300" rx="236" ry="236" />
+      <circle class="hv-sat" r="7" cx="300" cy="14"/>
+    </svg>
+    <div class="hv-shape">
+      <img class="hero-img hero-img--dor" src="assets/img/dor.jpg" alt="">
+      <img class="hero-img hero-img--livre" src="assets/img/livre.jpg" alt="">
+    </div>
+    <div class="hv-card hv-card--pain">
+      <svg viewBox="0 0 44 44"><circle cx="22" cy="22" r="18" class="hv-ring-bg"/><circle cx="22" cy="22" r="18" class="hv-ring"/></svg>
+      <p><b class="hv-num">8</b><span class="hv-word">dor intensa</span></p>
+    </div>
+    <div class="hv-card hv-card--team">
+      <ul><li>Or</li><li>Fi</li><li>Nu</li><li>Ps</li></ul>
+      <p>Uma equipe, <br>um plano só</p>
+    </div>
+    <svg class="hv-mark"><use href="#mark"/></svg>
   </div>
 </section>
 
