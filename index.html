@@ -396,9 +396,12 @@
         <svg class="ficha-mark"><use href="#mark"/></svg>
         <div><strong>Ficha de triagem</strong><span id="ficha-date"></span></div>
       </div>
-      <div class="ficha-meter" aria-hidden="true">
-        <svg viewBox="0 0 120 120"><circle cx="60" cy="60" r="52" class="meter-bg"/><circle cx="60" cy="60" r="52" class="meter-fg" id="meter-fg"/></svg>
-        <div class="meter-label"><b id="meter-num">–</b><span>intensidade</span></div>
+      <div class="ficha-pain">
+        <div class="ficha-meter" aria-hidden="true">
+          <svg viewBox="0 0 120 120"><circle cx="60" cy="60" r="52" class="meter-bg"/><circle cx="60" cy="60" r="52" class="meter-fg" id="meter-fg"/></svg>
+          <div class="meter-label"><b id="meter-num">–</b></div>
+        </div>
+        <p><span>Intensidade da dor</span><strong id="meter-word">a definir</strong></p>
       </div>
       <dl class="ficha-list">
         <div data-k="motivo"><dt>Motivo</dt><dd>—</dd></div>
@@ -499,6 +502,10 @@
           <label for="f-tel">WhatsApp com DDD</label>
         </div>
         <label class="check"><input type="checkbox" name="convenio" value="sim"><span>Quero saber sobre convênios e valores</span></label>
+        <div class="preview" aria-live="polite">
+          <p class="preview-label">Prévia da mensagem que vamos enviar</p>
+          <div class="preview-bubble" id="preview"></div>
+        </div>
         <p class="err" data-err="5">Preencha nome e um WhatsApp válido.</p>
       </fieldset>
 

@@ -85,6 +85,15 @@
     $('.deck-count b').textContent = current + 1;
   }
   function go(dir) { current = (current + dir + total) % total; layoutDeck(); }
+  function sizeDeck() {
+    cards.forEach(c => { c.style.height = 'auto'; });
+    const h = Math.max(innerWidth < 640 ? 0 : 420, ...cards.map(c => c.offsetHeight));
+    cards.forEach(c => { c.style.height = h + 'px'; });
+    deck.style.height = h + 40 + 'px';
+  }
+  sizeDeck();
+  addEventListener('resize', sizeDeck);
+  document.fonts && document.fonts.ready.then(sizeDeck);
   $('[data-deck="next"]').addEventListener('click', () => go(1));
   $('[data-deck="prev"]').addEventListener('click', () => go(-1));
   layoutDeck();
@@ -359,6 +368,8 @@
     $('#f-pain-word').textContent = painWord(p);
     const touched = fPain.dataset.touched || step > 2;
     $('#meter-num').textContent = touched ? p : '–';
+    $('#meter-word').textContent = touched ? painWord(p) : 'a definir';
+    if (step === 5) renderPreview();
     const fg = $('#meter-fg');
     fg.style.strokeDashoffset = touched ? 326.7 * (1 - p / 10) : 326.7;
     fg.style.stroke = p >= 7 ? 'var(--pain)' : p >= 4 ? '#E3A2AE' : 'var(--turq)';
@@ -402,7 +413,7 @@
     $('#step-num').textContent = n;
     bars.forEach((b, i) => b.classList.toggle('is-done', i < n));
     $('.flow-nav').classList.toggle('has-back', n > 1);
-    nextBtn.innerHTML = n === 5 ? '<svg><use href="#wa"/></svg>Enviar pelo WhatsApp' : 'Continuar';
+    nextBtn.innerHTML = n === 5 ? '<svg><use href="#wa"/></svg>Enviar<span class="hide-sm">&nbsp;pelo WhatsApp</span>' : 'Continuar';
     nextBtn.classList.toggle('btn-wa', n === 5);
     syncFicha();
     setTimeout(() => s.querySelector('input')?.focus({ preventScroll: true }), 60);
@@ -420,25 +431,35 @@
   // avança sozinho na etapa 1 ao escolher
   $$('input[name="motivo"]').forEach(r => r.addEventListener('change', () => setTimeout(() => step === 1 && show(2), 380)));
 
-  function finish() {
+  function buildLines() {
     const u = UNITS[val('unidade')];
     const nome = $('#f-nome').value.trim();
-    const lines = [
+    return [
       `Olá, Ortolago! Vim pelo site e preenchi a ficha de triagem.`,
       ``,
-      `*Nome:* ${nome}`,
-      `*WhatsApp:* ${$('#f-tel').value}`,
+      `*Nome:* ${nome || '…'}`,
+      `*WhatsApp:* ${$('#f-tel').value || '…'}`,
       `*Motivo:* ${val('motivo')}`,
       `*Região:* ${vals('regiao').join(', ')}`,
       `*Intensidade da dor:* ${fPain.value}/10 (${painWord(+fPain.value)})`,
       `*Há quanto tempo:* ${val('tempo')}`,
       val('antes') ? `*Já tratou antes:* ${val('antes')}` : null,
-      `*Unidade:* ${u.name}`,
+      `*Unidade:* ${u ? u.name : ''}`,
       val('periodo') ? `*Melhor período:* ${val('periodo')}` : null,
       $('input[name="convenio"]').checked ? `Quero saber sobre convênios e valores.` : null,
       ``,
       `Podem me ajudar a agendar uma avaliação?`
     ].filter(l => l !== null);
+  }
+  const esc = t => t.replace(/[&<>]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;' }[c]));
+  function renderPreview() {
+    $('#preview').innerHTML = buildLines().map(l => esc(l).replace(/\*(.+?)\*/g, '<b>$1</b>')).join('\n');
+  }
+
+  function finish() {
+    const u = UNITS[val('unidade')];
+    const nome = $('#f-nome').value.trim();
+    const lines = buildLines();
     waLink = `https://wa.me/${u.wa}?text=${encodeURIComponent(lines.join('\n'))}`;
     $('#done-name').textContent = nome.split(' ')[0];
     $('#done-unit').textContent = u.name;
