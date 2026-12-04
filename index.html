@@ -1,0 +1,528 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ortolago · Centro de controle da dor em Brasília</title>
+<meta name="description" content="Ortopedia, fisioterapia, RPG, osteopatia, pilates, acupuntura, nutrição, psicologia e Academia 60+. Unidades no Lago Norte, Lago Sul e EPTG. Viver sem dor é possível.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Urbanist:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Newsreader:ital,opsz,wght@0,6..72,400;1,6..72,400;1,6..72,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Ccircle cx='20' cy='20' r='20' fill='%2317A2C4'/%3E%3Ccircle cx='20' cy='10' r='3.4' fill='white'/%3E%3Cpath d='M9 13c3 5 7 7 11 7s8-2 11-7M20 20v13' stroke='white' stroke-width='2.6' fill='none' stroke-linecap='round'/%3E%3C/svg%3E">
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="mark" viewBox="0 0 40 48">
+    <circle cx="20" cy="7" r="4.2" fill="currentColor"/>
+    <path d="M4 10c4 8 9.5 12 16 12s12-4 16-12" stroke="currentColor" stroke-width="3" fill="none" stroke-linecap="round"/>
+    <path d="M20 22v23" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>
+    <path d="M13 31c4.5-3 9.5-3 14 0M15 39c3.2-2 6.8-2 10 0" stroke="currentColor" stroke-width="2.2" fill="none" stroke-linecap="round" opacity=".55"/>
+  </symbol>
+  <symbol id="wa" viewBox="0 0 24 24"><path fill="currentColor" d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21c5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2Zm0 18.15c-1.48 0-2.93-.4-4.2-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 4.54 0 8.24 3.7 8.24 8.24 0 4.55-3.7 8.24-8.24 8.24Zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.25-.64.81-.79.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.38.11-.51.11-.11.25-.29.37-.43.13-.15.17-.25.25-.42.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.22.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.14-1.18-.06-.1-.22-.16-.47-.28Z"/></symbol>
+  <symbol id="arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
+</svg>
+
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
+
+<header class="top" id="top">
+  <a href="#" class="brand" aria-label="Ortolago, início">
+    <svg class="brand-mark"><use href="#mark"/></svg>
+    <span class="brand-word"><b>ORTO</b>LAGO</span>
+  </a>
+  <nav class="nav" aria-label="Principal">
+    <a href="#sinais">Sinais</a>
+    <a href="#metodo">Método</a>
+    <a href="#cuidados">Tratamentos</a>
+    <a href="#academia">Academia 60+</a>
+    <a href="#unidades">Unidades</a>
+  </nav>
+  <button class="btn btn-small" data-open-form>Agendar avaliação</button>
+  <button class="menu-toggle" aria-label="Abrir menu" aria-expanded="false"><span></span><span></span></button>
+</header>
+
+<main id="conteudo">
+
+<!-- HERO · Escala da dor -->
+<section class="hero" data-level="8" aria-labelledby="hero-title">
+  <div class="hero-media" aria-hidden="true">
+    <img class="hero-img hero-img--dor" src="assets/img/dor.jpg" alt="">
+    <img class="hero-img hero-img--livre" src="assets/img/livre.jpg" alt="">
+    <div class="hero-veil"></div>
+  </div>
+
+  <div class="hero-copy">
+    <p class="hero-kicker">Centro de controle da dor · Brasília</p>
+    <h1 id="hero-title" class="hero-title">
+      <span class="ht" data-range="high">Acordar travado todos os dias não é normal.</span>
+      <span class="ht" data-range="mid">Dor não é diagnóstico. É o começo de uma investigação.</span>
+      <span class="ht" data-range="low">Viver sem dor é possível.</span>
+    </h1>
+    <p class="hero-sub">Ortopedia, fisioterapia, RPG, osteopatia, nutrição e psicologia trabalhando no mesmo plano — o seu. Arraste a escala e conte pra gente onde você está hoje.</p>
+    <div class="hero-actions">
+      <button class="btn" data-open-form data-from-scale>Começar pela minha dor</button>
+      <a class="link" href="#metodo">Como funciona o cuidado</a>
+    </div>
+  </div>
+
+  <div class="scale" role="group" aria-labelledby="scale-label">
+    <div class="scale-head">
+      <span id="scale-label">Qual é a sua dor hoje, de 0 a 10?</span>
+      <output class="scale-value" for="pain"><b>8</b><small>/10</small> <em class="scale-word">intensa</em></output>
+    </div>
+    <div class="scale-track">
+      <input type="range" id="pain" min="0" max="10" step="1" value="8" aria-describedby="scale-label">
+      <div class="scale-fill"></div>
+      <ol class="scale-ticks" aria-hidden="true">
+        <li>0</li><li>1</li><li>2</li><li>3</li><li>4</li><li>5</li><li>6</li><li>7</li><li>8</li><li>9</li><li>10</li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<!-- Faixa de especialidades -->
+<div class="ribbon" aria-hidden="true">
+  <div class="ribbon-track">
+    <span>Ortopedia</span><span>Fisioterapia</span><span>RPG</span><span>Osteopatia</span><span>Pilates</span><span>Acupuntura</span><span>Ondas de choque</span><span>Magnetoterapia</span><span>Nutrição</span><span>Psicologia</span><span>Academia 60+</span>
+    <span>Ortopedia</span><span>Fisioterapia</span><span>RPG</span><span>Osteopatia</span><span>Pilates</span><span>Acupuntura</span><span>Ondas de choque</span><span>Magnetoterapia</span><span>Nutrição</span><span>Psicologia</span><span>Academia 60+</span>
+  </div>
+</div>
+
+<!-- SINAIS · baralho de sintomas -->
+<section class="signals" id="sinais" aria-labelledby="sinais-title">
+  <div class="signals-intro">
+    <h2 id="sinais-title">Sinais que você aprendeu a ignorar</h2>
+    <p>O corpo avisa antes de travar. Passe as cartas e veja se alguma delas descreve a sua rotina — o que parece “coisa da idade” quase sempre tem nome, causa e tratamento.</p>
+    <div class="deck-controls">
+      <button class="round" data-deck="prev" aria-label="Carta anterior"><svg><use href="#arrow"/></svg></button>
+      <span class="deck-count"><b>1</b> de <span>6</span></span>
+      <button class="round" data-deck="next" aria-label="Próxima carta"><svg><use href="#arrow"/></svg></button>
+    </div>
+    <p class="deck-hint">Arraste a carta para o lado</p>
+  </div>
+
+  <div class="deck" aria-live="polite">
+    <article class="card-sign" data-tone="1">
+      <span class="sign-tag">Coluna · manhã</span>
+      <h3>Acordar travado, cansado e com dor.</h3>
+      <p>Rigidez que melhora só depois de uma hora em pé pode ser inflamação crônica de baixo grau. Não é frescura, e não é para conviver.</p>
+      <footer><span>Quem olha por isso</span><strong>Ortopedia + Fisioterapia</strong></footer>
+    </article>
+    <article class="card-sign" data-tone="2">
+      <span class="sign-tag">Cervical · celular</span>
+      <h3>Dor na base do pescoço. Cabeça pesada. Braço adormecendo.</h3>
+      <p>A cabeça inclinada sobre a tela multiplica a carga na cervical. O formigamento no braço é o sinal de que um nervo já está pedindo espaço.</p>
+      <footer><span>Quem olha por isso</span><strong>RPG + Osteopatia</strong></footer>
+    </article>
+    <article class="card-sign" data-tone="3">
+      <span class="sign-tag">Pernas · circulação e nervo</span>
+      <h3>Queimação nas pernas, formigamento, cansaço que não passa.</h3>
+      <p>Pode ser deficiência de vitaminas — e a reposição injetável age diferente do comprimido. A investigação começa por exames, não por palpite.</p>
+      <footer><span>Quem olha por isso</span><strong>Ortopedia + Nutrição</strong></footer>
+    </article>
+    <article class="card-sign" data-tone="4">
+      <span class="sign-tag">Lombar · escritório</span>
+      <h3>Ar-condicionado ligado, coluna curvada e a seca de Brasília lá fora.</h3>
+      <p>Musculatura fria, postura sentada por horas e pouca hidratação: a combinação perfeita para uma crise de coluna em plena terça-feira.</p>
+      <footer><span>Quem olha por isso</span><strong>Fisioterapia + Pilates</strong></footer>
+    </article>
+    <article class="card-sign" data-tone="5">
+      <span class="sign-tag">Ossos · prevenção</span>
+      <h3>Você não sente o osso enfraquecer. Até ele falhar.</h3>
+      <p>Osteoporose e perda de massa muscular são silenciosas. Força e equilíbrio treinados com orientação são a melhor proteção contra quedas.</p>
+      <footer><span>Quem olha por isso</span><strong>Ortopedia + Academia 60+</strong></footer>
+    </article>
+    <article class="card-sign" data-tone="6">
+      <span class="sign-tag">Esporte · ombro e cotovelo</span>
+      <h3>O beach tennis virou febre. A dor no ombro não precisa virar crônica.</h3>
+      <p>Gesto repetido, areia instável e pouca preparação. Tratar cedo, com ondas de choque e fortalecimento, devolve você à quadra mais rápido.</p>
+      <footer><span>Quem olha por isso</span><strong>Ortopedia do esporte</strong></footer>
+    </article>
+  </div>
+</section>
+
+<!-- MANIFESTO -->
+<section class="manifesto" aria-label="Nossa forma de cuidar">
+  <p class="manifesto-text" data-words>Muita gente chega aqui depois de passar por vários lugares. Trocou de remédio, de médico, de travesseiro. Na Ortolago, a dor é o ponto de partida: a gente investiga a causa, alivia o que incomoda e fortalece o corpo para que ela não volte.</p>
+</section>
+
+<!-- MÉTODO · rolagem horizontal fixa -->
+<section class="method" id="metodo" aria-labelledby="metodo-title">
+  <div class="method-sticky">
+    <div class="method-head">
+      <h2 id="metodo-title">O caminho até viver sem dor</h2>
+      <p>Quatro etapas, uma equipe só. Você não precisa montar o próprio tratamento indo de consultório em consultório.</p>
+      <div class="method-progress" aria-hidden="true"><span></span></div>
+    </div>
+    <div class="method-rail">
+      <article class="step">
+        <div class="step-img"><img src="assets/img/consulta.jpg" alt="Médico mostra exame de imagem ao paciente em um tablet" loading="lazy"></div>
+        <div class="step-body">
+          <span class="step-n">1</span>
+          <h3>Investigar</h3>
+          <p>Consulta ortopédica, exame físico detalhado e leitura dos exames de imagem. Descobrimos de onde a dor vem — e o que a mantém.</p>
+          <ul><li>Ortopedia</li><li>Avaliação postural</li><li>Psicologia</li></ul>
+        </div>
+      </article>
+      <article class="step">
+        <div class="step-img"><img src="assets/img/ondas.jpg" alt="Aplicação de terapia por ondas de choque no ombro" loading="lazy"></div>
+        <div class="step-body">
+          <span class="step-n">2</span>
+          <h3>Aliviar</h3>
+          <p>Tecnologia e terapia manual para tirar a dor do caminho: ondas de choque, magnetoterapia, acupuntura e osteopatia.</p>
+          <ul><li>Ondas de choque</li><li>Magnetoterapia</li><li>Acupuntura</li></ul>
+        </div>
+      </article>
+      <article class="step">
+        <div class="step-img"><img src="assets/img/forca.jpg" alt="Fisioterapeuta orienta paciente em exercício com halteres" loading="lazy"></div>
+        <div class="step-body">
+          <span class="step-n">3</span>
+          <h3>Fortalecer</h3>
+          <p>Fisioterapia, RPG e pilates reconstroem a base: músculos que protegem a articulação e uma postura que deixa de sobrecarregar.</p>
+          <ul><li>Fisioterapia</li><li>RPG</li><li>Pilates</li></ul>
+        </div>
+      </article>
+      <article class="step">
+        <div class="step-img"><img src="assets/img/senior.jpg" alt="Grupo de pessoas mais velhas fazendo exercícios em uma sala ampla" loading="lazy"></div>
+        <div class="step-body">
+          <span class="step-n">4</span>
+          <h3>Manter</h3>
+          <p>Alimentação que reduz a inflamação, acompanhamento emocional e treino na Academia 60+. É assim que a dor não volta.</p>
+          <ul><li>Nutrição</li><li>Academia 60+</li><li>Acompanhamento</li></ul>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- TABELA DE CUIDADOS -->
+<section class="care" id="cuidados" aria-labelledby="cuidados-title">
+  <div class="care-head">
+    <h2 id="cuidados-title">A tabela de cuidados</h2>
+    <p>Cada especialidade é um elemento. Combinadas, formam o seu tratamento. Escolha o seu objetivo e veja quais entram na sua fórmula.</p>
+  </div>
+  <div class="filters" role="tablist" aria-label="Filtrar por objetivo">
+    <button role="tab" aria-selected="true" data-filter="all">Todos</button>
+    <button role="tab" aria-selected="false" data-filter="dor">Aliviar a dor</button>
+    <button role="tab" aria-selected="false" data-filter="mov">Recuperar movimento</button>
+    <button role="tab" aria-selected="false" data-filter="prev">Prevenir</button>
+    <button role="tab" aria-selected="false" data-filter="mente">Corpo e mente</button>
+  </div>
+  <div class="table" id="care-table"></div>
+</section>
+
+<!-- ACADEMIA 60+ -->
+<section class="academy" id="academia" aria-labelledby="academia-title">
+  <div class="academy-photo">
+    <img src="assets/img/senior2.jpg" alt="Homens acima de 60 anos se cumprimentam após treino em uma quadra" loading="lazy">
+  </div>
+  <div class="academy-copy">
+    <p class="academy-kicker">Academia Ortolago 60+ · Lago Norte e EPTG</p>
+    <h2 id="academia-title">
+      <span class="balance-word">Força.</span>
+      <span class="balance-word">Equilíbrio.</span>
+      <span class="balance-word">Autonomia.</span>
+    </h2>
+    <p>Uma academia pensada para quem tem 60 anos ou mais, com turmas pequenas e treinos acompanhados por profissionais que conversam com a equipe de ortopedia e fisioterapia. Viver bem é se manter em movimento.</p>
+    <ul class="academy-list">
+      <li><strong>Treino funcional</strong> para o dia a dia: levantar, subir escadas, carregar sacolas.</li>
+      <li><strong>Equilíbrio e prevenção de quedas</strong> com progressão segura.</li>
+      <li><strong>Aulão funcional</strong> aberto com café da manhã — venha conhecer.</li>
+      <li><strong>Plano anual</strong> com brinde exclusivo Ortolago.</li>
+    </ul>
+    <button class="btn" data-open-form data-motivo="academia">Agendar uma aula experimental</button>
+  </div>
+  <div class="balance" aria-hidden="true">
+    <div class="balance-beam"><span></span><span></span></div>
+    <div class="balance-pivot"></div>
+  </div>
+</section>
+
+<!-- ESPORTE EM BRASÍLIA -->
+<section class="sport" aria-labelledby="sport-title">
+  <div class="sport-head">
+    <h2 id="sport-title">Brasília se move. A gente cuida de quem se move.</h2>
+    <p>Das melhores ciclovias do país às quadras de areia lotadas no fim de tarde: prevenção, tratamento de lesões e retorno ao esporte com segurança.</p>
+  </div>
+  <div class="panels">
+    <figure class="panel is-open" tabindex="0">
+      <img src="assets/img/beach.jpg" alt="Jogadores em quadra de areia ao ar livre" loading="lazy">
+      <figcaption><strong>Beach tennis</strong><span>Ombro, cotovelo e tornozelo: gestos repetidos em terreno instável pedem preparo e tratamento precoce.</span></figcaption>
+    </figure>
+    <figure class="panel" tabindex="0">
+      <img src="assets/img/bike.jpg" alt="Dois ciclistas pedalando em uma estrada" loading="lazy">
+      <figcaption><strong>Ciclismo</strong><span>Ajuste de postura, joelho e lombar. Horas no selim não precisam terminar em dor.</span></figcaption>
+    </figure>
+    <figure class="panel" tabindex="0">
+      <img src="assets/img/corrida.jpg" alt="Corredor alongando em pista de atletismo" loading="lazy">
+      <figcaption><strong>Corrida</strong><span>Canelite, fascite e tendinites tratadas com ondas de choque e fortalecimento direcionado.</span></figcaption>
+    </figure>
+    <figure class="panel" tabindex="0">
+      <img src="assets/img/pilates.jpg" alt="Mulher praticando pilates no reformer" loading="lazy">
+      <figcaption><strong>Pilates</strong><span>Controle, mobilidade e core forte — a base que protege todos os outros esportes.</span></figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- UNIDADES · mapa do lago -->
+<section class="units" id="unidades" aria-labelledby="unidades-title">
+  <div class="units-copy">
+    <h2 id="unidades-title">Três endereços ao redor do lago</h2>
+    <p>Escolha a unidade mais perto da sua rotina. Cada uma tem WhatsApp próprio para agendar.</p>
+    <div class="unit-tabs" role="tablist" aria-label="Unidades">
+      <button role="tab" aria-selected="true" data-unit="norte">Lago Norte</button>
+      <button role="tab" aria-selected="false" data-unit="sul">Lago Sul</button>
+      <button role="tab" aria-selected="false" data-unit="eptg">EPTG</button>
+    </div>
+    <div class="unit-card" aria-live="polite">
+      <h3 class="unit-name">Ortolago Lago Norte</h3>
+      <p class="unit-desc">Clínica e Academia Ortolago 60+, com vista para a orla.</p>
+      <p class="unit-phone">(61) 98659-0948</p>
+      <a class="btn btn-wa unit-wa" href="https://wa.me/5561986590948" target="_blank" rel="noopener"><svg><use href="#wa"/></svg>Falar com o Lago Norte</a>
+    </div>
+  </div>
+  <div class="map">
+    <svg viewBox="0 0 600 520" role="img" aria-label="Mapa estilizado do Lago Paranoá com as três unidades">
+      <defs>
+        <linearGradient id="water" x1="0" x2="1" y1="0" y2="1">
+          <stop offset="0" stop-color="#BFE6F1"/><stop offset="1" stop-color="#7CCAE0"/>
+        </linearGradient>
+      </defs>
+      <g class="map-contours" fill="none" stroke="#17A2C4" stroke-opacity=".18">
+        <path d="M60 140c60-80 170-110 260-90s170 40 220 120 20 190-60 240-190 60-280 30S20 330 30 250s-10-60 30-110Z"/>
+        <path d="M40 160c60-100 190-130 290-110s180 50 230 140 10 210-80 260-210 60-300 20S0 340 10 250s-10-50 30-90Z"/>
+      </g>
+      <path class="lake" fill="url(#water)" d="M150 120c30-20 60-10 80 15s35 40 70 30 60-45 95-40 40 40 30 70-40 45-35 80 50 50 60 95-20 90-60 95-70-35-100-30-50 50-90 40-50-55-40-95 40-60 20-90-55-35-55-75 25-75 25-95Z"/>
+      <path d="M135 245c35-15 60 0 95 5" stroke="#fff" stroke-opacity=".6" stroke-width="2" fill="none" stroke-dasharray="4 6"/>
+      <path d="M330 340c40 10 70 0 100-20" stroke="#fff" stroke-opacity=".6" stroke-width="2" fill="none" stroke-dasharray="4 6"/>
+      <text x="300" y="250" class="map-lake-label">Lago Paranoá</text>
+      <g class="pin is-active" data-unit="norte" transform="translate(380 92)" tabindex="-1">
+        <circle class="pin-pulse" r="18"/><circle class="pin-dot" r="9"/><text y="-22">Lago Norte</text>
+      </g>
+      <g class="pin" data-unit="sul" transform="translate(410 430)" tabindex="-1">
+        <circle class="pin-pulse" r="18"/><circle class="pin-dot" r="9"/><text y="34">Lago Sul</text>
+      </g>
+      <g class="pin" data-unit="eptg" transform="translate(88 300)" tabindex="-1">
+        <circle class="pin-pulse" r="18"/><circle class="pin-dot" r="9"/><text y="34">EPTG</text>
+      </g>
+    </svg>
+  </div>
+</section>
+
+<!-- PERGUNTAS · conversa -->
+<section class="chat" aria-labelledby="chat-title">
+  <div class="chat-copy">
+    <h2 id="chat-title">Perguntas que chegam no nosso WhatsApp</h2>
+    <p>Toque em uma pergunta e veja a resposta que a nossa equipe costuma dar.</p>
+  </div>
+  <div class="phone">
+    <div class="phone-bar">
+      <svg class="phone-avatar"><use href="#mark"/></svg>
+      <div><strong>Ortolago</strong><span class="phone-status">online</span></div>
+    </div>
+    <div class="phone-feed" id="chat-feed" aria-live="polite">
+      <div class="bubble bubble-in">Olá! 👋 Escolha uma dúvida aqui embaixo.</div>
+    </div>
+    <div class="phone-questions" id="chat-questions"></div>
+  </div>
+</section>
+
+<!-- CTA FINAL -->
+<section class="final" aria-labelledby="final-title">
+  <img class="final-bg" src="assets/img/lago.jpg" alt="" aria-hidden="true" loading="lazy">
+  <div class="final-inner">
+    <svg class="final-mark" aria-hidden="true"><use href="#mark"/></svg>
+    <h2 id="final-title">A dor de hoje pode ser a última conversa sobre ela.</h2>
+    <p>Responda cinco perguntas rápidas e a unidade mais perto de você recebe o seu caso pelo WhatsApp.</p>
+    <button class="btn btn-light" data-open-form>Começar minha avaliação</button>
+  </div>
+</section>
+
+</main>
+
+<footer class="foot">
+  <div class="foot-brand">
+    <a href="#" class="brand brand--light"><svg class="brand-mark"><use href="#mark"/></svg><span class="brand-word"><b>ORTO</b>LAGO</span></a>
+    <p>The way of life. Centro de excelência no controle da dor.</p>
+  </div>
+  <div class="foot-col">
+    <h4>Unidades</h4>
+    <p>Lago Norte · (61) 98659-0948</p>
+    <p>Lago Sul · (61) 98519-1001</p>
+    <p>EPTG · (61) 99183-7542</p>
+  </div>
+  <div class="foot-col">
+    <h4>Especialidades</h4>
+    <p>Ortopedia, fisioterapia, RPG, osteopatia, pilates, acupuntura, nutrição, psicologia, ondas de choque e magnetoterapia.</p>
+  </div>
+  <div class="foot-col">
+    <h4>Siga</h4>
+    <p><a href="https://www.instagram.com/ortolago/" target="_blank" rel="noopener">@ortolago no Instagram</a></p>
+  </div>
+  <p class="foot-legal">Proposta de site · Ortolago · Brasília/DF</p>
+</footer>
+
+<button class="fab" data-open-form aria-label="Agendar pelo WhatsApp">
+  <svg><use href="#wa"/></svg><span>Agendar</span>
+</button>
+
+<!-- Drawer de tratamento -->
+<aside class="drawer" id="drawer" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="drawer-title">
+  <div class="drawer-scrim" data-close-drawer></div>
+  <div class="drawer-panel">
+    <button class="drawer-close round" data-close-drawer aria-label="Fechar"><svg><use href="#close"/></svg></button>
+    <div class="drawer-img"><img alt="" id="drawer-img"></div>
+    <div class="drawer-body">
+      <span class="drawer-symbol" id="drawer-symbol"></span>
+      <h3 id="drawer-title"></h3>
+      <p id="drawer-text"></p>
+      <h4>Indicado para</h4>
+      <ul id="drawer-list"></ul>
+      <button class="btn" data-open-form id="drawer-cta">Quero saber se é para mim</button>
+    </div>
+  </div>
+</aside>
+
+<!-- FORMULÁRIO · ficha de triagem -->
+<div class="modal" id="modal" aria-hidden="true">
+  <div class="modal-scrim" data-close-modal></div>
+  <div class="modal-box" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <button class="modal-close round" data-close-modal aria-label="Fechar formulário"><svg><use href="#close"/></svg></button>
+
+    <aside class="ficha" aria-label="Resumo da sua ficha">
+      <div class="ficha-head">
+        <svg class="ficha-mark"><use href="#mark"/></svg>
+        <div><strong>Ficha de triagem</strong><span id="ficha-date"></span></div>
+      </div>
+      <div class="ficha-meter" aria-hidden="true">
+        <svg viewBox="0 0 120 120"><circle cx="60" cy="60" r="52" class="meter-bg"/><circle cx="60" cy="60" r="52" class="meter-fg" id="meter-fg"/></svg>
+        <div class="meter-label"><b id="meter-num">–</b><span>intensidade</span></div>
+      </div>
+      <dl class="ficha-list">
+        <div data-k="motivo"><dt>Motivo</dt><dd>—</dd></div>
+        <div data-k="regiao"><dt>Região</dt><dd>—</dd></div>
+        <div data-k="tempo"><dt>Há quanto tempo</dt><dd>—</dd></div>
+        <div data-k="unidade"><dt>Unidade</dt><dd>—</dd></div>
+        <div data-k="nome"><dt>Paciente</dt><dd>—</dd></div>
+      </dl>
+      <p class="ficha-note">Suas respostas viram uma mensagem pronta para a equipe — sem repetir a história do zero.</p>
+    </aside>
+
+    <form class="flow" id="flow" novalidate>
+      <div class="flow-top">
+        <p class="flow-step-label">Etapa <b id="step-num">1</b> de 5</p>
+        <div class="flow-bar" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+      </div>
+
+      <fieldset class="stage is-active" data-stage="1">
+        <legend id="modal-title">O que te traz à Ortolago?</legend>
+        <p class="stage-help">Escolha a opção mais próxima. Dá para detalhar depois.</p>
+        <div class="options options--grid">
+          <label class="opt"><input type="radio" name="motivo" value="Dor que não passa"><span><i class="ico ico-dor"></i>Dor que não passa</span></label>
+          <label class="opt"><input type="radio" name="motivo" value="Lesão ou pós-cirurgia"><span><i class="ico ico-lesao"></i>Lesão ou pós-cirurgia</span></label>
+          <label class="opt"><input type="radio" name="motivo" value="Coluna e postura"><span><i class="ico ico-coluna"></i>Coluna e postura</span></label>
+          <label class="opt"><input type="radio" name="motivo" value="Esporte e performance"><span><i class="ico ico-esporte"></i>Esporte e performance</span></label>
+          <label class="opt"><input type="radio" name="motivo" value="Academia 60+"><span><i class="ico ico-60"></i>Academia 60+</span></label>
+          <label class="opt"><input type="radio" name="motivo" value="Nutrição ou psicologia"><span><i class="ico ico-mente"></i>Nutrição ou psicologia</span></label>
+        </div>
+        <p class="err" data-err="1">Escolha uma opção para continuar.</p>
+      </fieldset>
+
+      <fieldset class="stage" data-stage="2">
+        <legend>Onde você sente e com que força?</legend>
+        <p class="stage-help">Marque uma ou mais regiões.</p>
+        <div class="options options--chips">
+          <label class="chip"><input type="checkbox" name="regiao" value="Pescoço"><span>Pescoço</span></label>
+          <label class="chip"><input type="checkbox" name="regiao" value="Ombro"><span>Ombro</span></label>
+          <label class="chip"><input type="checkbox" name="regiao" value="Coluna lombar"><span>Coluna lombar</span></label>
+          <label class="chip"><input type="checkbox" name="regiao" value="Quadril"><span>Quadril</span></label>
+          <label class="chip"><input type="checkbox" name="regiao" value="Joelho"><span>Joelho</span></label>
+          <label class="chip"><input type="checkbox" name="regiao" value="Mão e punho"><span>Mão e punho</span></label>
+          <label class="chip"><input type="checkbox" name="regiao" value="Pé e tornozelo"><span>Pé e tornozelo</span></label>
+          <label class="chip"><input type="checkbox" name="regiao" value="Sem dor no momento"><span>Sem dor no momento</span></label>
+        </div>
+        <div class="mini-scale">
+          <label for="f-pain">Intensidade hoje: <b id="f-pain-val">5</b>/10 <em id="f-pain-word">moderada</em></label>
+          <input type="range" id="f-pain" name="intensidade" min="0" max="10" value="5">
+          <div class="mini-scale-ends"><span>sem dor</span><span>a pior possível</span></div>
+        </div>
+        <p class="err" data-err="2">Marque pelo menos uma região.</p>
+      </fieldset>
+
+      <fieldset class="stage" data-stage="3">
+        <legend>Há quanto tempo isso acontece?</legend>
+        <p class="stage-help">A duração muda a forma de investigar.</p>
+        <div class="options options--timeline">
+          <label class="tl"><input type="radio" name="tempo" value="Alguns dias"><span><b>Dias</b>Começou agora</span></label>
+          <label class="tl"><input type="radio" name="tempo" value="Algumas semanas"><span><b>Semanas</b>Não melhorou sozinho</span></label>
+          <label class="tl"><input type="radio" name="tempo" value="Alguns meses"><span><b>Meses</b>Vai e volta</span></label>
+          <label class="tl"><input type="radio" name="tempo" value="Mais de um ano"><span><b>Anos</b>Já faz parte da rotina</span></label>
+        </div>
+        <p class="stage-q">Você já tratou isso antes?</p>
+        <div class="options options--inline">
+          <label class="chip"><input type="radio" name="antes" value="Sim, sem resultado"><span>Sim, sem resultado</span></label>
+          <label class="chip"><input type="radio" name="antes" value="Sim, melhorou e voltou"><span>Sim, melhorou e voltou</span></label>
+          <label class="chip"><input type="radio" name="antes" value="Ainda não"><span>Ainda não</span></label>
+        </div>
+        <p class="err" data-err="3">Conte há quanto tempo isso acontece.</p>
+      </fieldset>
+
+      <fieldset class="stage" data-stage="4">
+        <legend>Qual unidade fica melhor para você?</legend>
+        <p class="stage-help">A mensagem vai direto para o WhatsApp da unidade escolhida.</p>
+        <div class="options options--units">
+          <label class="unit-opt"><input type="radio" name="unidade" value="norte"><span><b>Lago Norte</b>Clínica e Academia 60+</span></label>
+          <label class="unit-opt"><input type="radio" name="unidade" value="sul"><span><b>Lago Sul</b>Clínica</span></label>
+          <label class="unit-opt"><input type="radio" name="unidade" value="eptg"><span><b>EPTG</b>Centro Clínico by Ortolago</span></label>
+        </div>
+        <p class="stage-q">Melhor período</p>
+        <div class="options options--inline">
+          <label class="chip"><input type="radio" name="periodo" value="Manhã"><span>Manhã</span></label>
+          <label class="chip"><input type="radio" name="periodo" value="Tarde"><span>Tarde</span></label>
+          <label class="chip"><input type="radio" name="periodo" value="Noite"><span>Noite</span></label>
+          <label class="chip"><input type="radio" name="periodo" value="Qualquer horário"><span>Qualquer horário</span></label>
+        </div>
+        <p class="err" data-err="4">Escolha uma unidade.</p>
+      </fieldset>
+
+      <fieldset class="stage" data-stage="5">
+        <legend>Para quem é o atendimento?</legend>
+        <p class="stage-help">Usamos esses dados só para responder você.</p>
+        <div class="field">
+          <input id="f-nome" name="nome" type="text" autocomplete="name" placeholder=" " required>
+          <label for="f-nome">Seu nome</label>
+        </div>
+        <div class="field">
+          <input id="f-tel" name="telefone" type="tel" inputmode="tel" autocomplete="tel" placeholder=" " required>
+          <label for="f-tel">WhatsApp com DDD</label>
+        </div>
+        <label class="check"><input type="checkbox" name="convenio" value="sim"><span>Quero saber sobre convênios e valores</span></label>
+        <p class="err" data-err="5">Preencha nome e um WhatsApp válido.</p>
+      </fieldset>
+
+      <div class="stage stage-done" data-stage="done" tabindex="-1">
+        <svg class="check-anim" viewBox="0 0 96 96" aria-hidden="true">
+          <circle class="ring" cx="48" cy="48" r="44"/>
+          <path class="tick" d="M30 49l12 12 24-26"/>
+        </svg>
+        <h3>Ficha enviada, <span id="done-name"></span>.</h3>
+        <p>Abrimos o WhatsApp da unidade <b id="done-unit"></b> com a sua mensagem pronta. Se a janela não abriu, use o botão abaixo.</p>
+        <div class="done-actions">
+          <a class="btn btn-wa" id="done-wa" href="#" target="_blank" rel="noopener"><svg><use href="#wa"/></svg>Ir para o WhatsApp</a>
+          <button type="button" class="btn btn-ghost" id="restart">Refazer formulário</button>
+        </div>
+      </div>
+
+      <div class="flow-nav">
+        <button type="button" class="btn btn-ghost" id="back">Voltar</button>
+        <button type="button" class="btn" id="next">Continuar</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<script src="js/main.js"></script>
+</body>
+</html>
