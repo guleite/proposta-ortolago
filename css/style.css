@@ -292,6 +292,12 @@ svg{width:1em;height:1em}
 .map-canvas{position:relative;border-radius:28px;background:linear-gradient(160deg,#fff,#F4FAFC);box-shadow:0 40px 80px -50px rgba(13,53,83,.45),inset 0 0 0 1px var(--line);overflow:hidden}
 .map-canvas>svg{display:block;width:100%;height:auto}
 .lake{fill:url(#water)}
+.r-epia,.r-eixo,.r-eptg{fill:none;stroke-linecap:round;stroke-linejoin:round}
+.r-epia{stroke:#CFE0E7;stroke-width:2}
+.r-eixo{stroke:#B7CCD6;stroke-width:2.2}
+.r-eptg{stroke:var(--turq);stroke-opacity:.55;stroke-width:2.6;transition:stroke-opacity .4s,stroke-width .4s}
+.map[data-unit="eptg"] .r-eptg{stroke-opacity:1;stroke-width:3.4}
+.r-bridge{fill:none;stroke:#fff;stroke-width:2.6;stroke-linecap:round}
 .map-label{position:absolute;transform:translate(-50%,-50%);font-size:.8rem;font-weight:500;color:var(--muted);white-space:nowrap;pointer-events:none}
 .map-label--lake{font-family:var(--serif);font-style:italic;font-size:1.05rem;font-weight:400;color:#fff;text-shadow:0 1px 8px rgba(13,53,83,.35)}
 .pin{position:absolute;transform:translate(-50%,-50%);display:grid;place-items:center;z-index:2}
