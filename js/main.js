@@ -5,9 +5,9 @@
   const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
 
   const UNITS = {
-    norte: { name: 'Lago Norte', full: 'Ortolago Lago Norte', phone: '(61) 98659-0948', wa: '5561986590948', desc: 'Clínica e Academia Ortolago 60+, com vista para a orla.' },
-    sul:   { name: 'Lago Sul',   full: 'Ortolago Lago Sul',   phone: '(61) 98519-1001', wa: '5561985191001', desc: 'Consultas de ortopedia, fisioterapia e terapias integrativas.' },
-    eptg:  { name: 'EPTG',       full: 'Centro Clínico by Ortolago · EPTG', phone: '(61) 99183-7542', wa: '5561991837542', desc: 'EPTG, Chácara 35, Lote 18A. Clínica e Academia 60+.' }
+    norte: { name: 'Lago Norte', full: 'Ortolago Lago Norte', phone: '(61) 98659-0948', wa: '5561986590948', desc: 'Clínica e Academia Ortolago 60+, com vista para a orla.', maps: 'Ortolago Lago Norte, Brasília - DF' },
+    sul:   { name: 'Lago Sul',   full: 'Ortolago Lago Sul',   phone: '(61) 98519-1001', wa: '5561985191001', desc: 'Consultas de ortopedia, fisioterapia e terapias integrativas.', maps: 'Ortolago Lago Sul, Brasília - DF' },
+    eptg:  { name: 'EPTG',       full: 'Centro Clínico by Ortolago · EPTG', phone: '(61) 99183-7542', wa: '5561991837542', desc: 'EPTG, Chácara 35, Lote 18A. Clínica e Academia 60+.', maps: 'EPTG Chácara 35 Lote 18A, Brasília - DF' }
   };
 
   const painWord = v => v === 0 ? 'sem dor' : v <= 3 ? 'leve' : v <= 6 ? 'moderada' : v <= 9 ? 'intensa' : 'a pior possível';
@@ -255,6 +255,8 @@
     const wa = $('.unit-wa');
     wa.href = `https://wa.me/${u.wa}?text=${encodeURIComponent('Olá, Ortolago! Vim pelo site e gostaria de agendar uma avaliação.')}`;
     wa.lastChild.textContent = `Falar com ${key === 'eptg' ? 'a EPTG' : 'o ' + u.name}`;
+    $('.unit-map').href = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(u.maps)}`;
+    $('.map').dataset.unit = key;
   }
   $$('.unit-tabs button').forEach(b => b.addEventListener('click', () => showUnit(b.dataset.unit)));
   $$('.pin').forEach(p => p.addEventListener('click', () => showUnit(p.dataset.unit)));
